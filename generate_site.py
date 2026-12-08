@@ -51,6 +51,15 @@ HEADER = """<!DOCTYPE html>
 <link rel="stylesheet" href="__CSS__">
 </head>
 <body>
+<div id="pwlock" style="position:fixed;inset:0;background:#8f1010;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;">
+  <div style="font-size:22px;font-weight:700;letter-spacing:3px;margin-bottom:6px;">国家知识产权局 · 电子证书验证</div>
+  <div style="font-size:13px;opacity:.85;margin-bottom:22px;">本页面受保护，请输入访问口令</div>
+  <div style="display:flex;gap:8px;">
+    <input id="pwinput" type="password" onkeydown="pwKey(event)" placeholder="访问口令" style="padding:10px 14px;font-size:15px;border:none;border-radius:4px;width:220px;outline:none;">
+    <button onclick="checkPw()" style="padding:10px 22px;font-size:15px;background:#d4af37;color:#8f1010;border:none;border-radius:4px;font-weight:700;cursor:pointer;">确 认</button>
+  </div>
+</div>
+<script src="__JS__"></script>
 <header class="topbar">
   <div class="topbar-inner">
     <div class="brand">
@@ -135,7 +144,8 @@ def cert_page(i):
 """
     html = (HEADER.replace("__TITLE__", f"电子专利证书 · {g} · 国家知识产权局")
                   .replace("__CSS__", "../assets/style.css")
-                  .replace("__HOME__", "../index.html")) + body + FOOTER
+                  .replace("__HOME__", "../index.html")
+                  .replace("__JS__", "../assets/pass.js")) + body + FOOTER
     with open(os.path.join(BASE, "cred", gn + ".html"), "w", encoding="utf-8") as f:
         f.write(html)
     return gn
@@ -174,7 +184,8 @@ function go(){{
 """
 index_html = (HEADER.replace("__TITLE__", "专利证书电子凭证查询 · 国家知识产权局")
                      .replace("__CSS__", "assets/style.css")
-                     .replace("__HOME__", "index.html")) + index_body + FOOTER
+                     .replace("__HOME__", "index.html")
+                     .replace("__JS__", "assets/pass.js")) + index_body + FOOTER
 with open(os.path.join(BASE, "index.html"), "w", encoding="utf-8") as f:
     f.write(index_html)
 
