@@ -1,0 +1,211 @@
+/* ============================================================
+   电子专利证书 验证页样式（仿国家知识产权局 epub.cnipa.gov.cn）
+   ============================================================ */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Microsoft YaHei", "PingFang SC", "SimSun", sans-serif;
+  background: #f2f2f0;
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- 顶部红条 ---------- */
+.topbar {
+  background: linear-gradient(180deg, #b21c1c 0%, #8f1010 100%);
+  color: #fff;
+  border-bottom: 4px solid #d4af37;
+}
+.topbar-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px 24px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.brand .emblem {
+  width: 46px; height: 46px;
+  background: #d4af37;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; font-weight: bold; color: #8f1010;
+  border: 2px solid #fff;
+}
+.brand .name {
+  font-size: 26px; font-weight: 700; letter-spacing: 3px;
+}
+.brand .name small {
+  display: block; font-size: 11px; font-weight: 400;
+  letter-spacing: 1px; opacity: .9; margin-top: 2px;
+}
+.topnav {
+  display: flex; gap: 18px; font-size: 15px;
+}
+.topnav a { color: #fff; text-decoration: none; }
+.topnav a:hover { text-decoration: underline; }
+
+/* ---------- 主体 ---------- */
+.main {
+  flex: 1;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 28px 20px 40px;
+  width: 100%;
+}
+.crumb { font-size: 13px; color: #777; margin-bottom: 16px; }
+.crumb a { color: #a00; text-decoration: none; }
+
+/* ---------- 证书卡片 ---------- */
+.cert-card {
+  background: #fffdf7;
+  border: 3px solid #b21c1c;
+  outline: 1px solid #d4af37;
+  outline-offset: -8px;
+  padding: 46px 54px 40px;
+  position: relative;
+  box-shadow: 0 8px 30px rgba(0,0,0,.12);
+}
+.cert-card::before {
+  content: "";
+  position: absolute; inset: 8px;
+  border: 1px solid #d4af37;
+  pointer-events: none;
+}
+.cert-no {
+  text-align: right; font-size: 13px; color: #555; margin-bottom: 6px;
+}
+.cert-title {
+  text-align: center;
+  font-size: 40px; font-weight: 800; color: #b21c1c;
+  letter-spacing: 8px; margin: 6px 0 4px;
+}
+.cert-subtitle {
+  text-align: center; font-size: 13px; color: #888; letter-spacing: 2px;
+  margin-bottom: 28px;
+}
+.cert-body { border-top: 2px solid #d4af37; padding-top: 22px; }
+
+.field {
+  display: flex;
+  margin-bottom: 15px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.field .label {
+  flex: 0 0 150px;
+  color: #333; font-weight: 700; text-align: justify;
+  text-align-last: justify;
+}
+.field .value {
+  flex: 1; padding-left: 18px; color: #111;
+}
+.field .value .name-big { font-size: 17px; font-weight: 700; }
+
+.cert-declare {
+  margin-top: 24px;
+  font-size: 13px; color: #666; line-height: 1.8;
+  border-top: 1px dashed #ccc; padding-top: 16px;
+}
+
+.cert-sign {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  gap: 34px;
+  margin-top: 30px;
+}
+.cert-sign .who { text-align: center; font-size: 15px; color: #333; }
+.cert-sign .who .post { color: #888; font-size: 12px; margin-bottom: 4px; }
+.cert-sign .who .sig {
+  font-size: 22px; font-weight: 700; color: #1a4f8b;
+  font-family: "KaiTi", "STKaiti", cursive; margin: 4px 0 2px;
+}
+.cert-sign .who .date { color: #555; font-size: 14px; }
+.stamp {
+  width: 118px; height: 118px; border: 4px solid #c00;
+  border-radius: 50%; color: #c00; flex: 0 0 auto;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  font-weight: 800; line-height: 1.25; text-align: center;
+  transform: rotate(-8deg);
+  font-size: 13px;
+}
+.stamp .star { font-size: 20px; }
+
+/* ---------- 验证提示区 ---------- */
+.verify {
+  margin-top: 22px;
+  background: #eaf6ec;
+  border: 1px solid #5aa65e;
+  border-radius: 6px;
+  padding: 14px 20px;
+  display: flex; align-items: center; gap: 12px;
+}
+.verify .icon {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: #2e8b3c; color: #fff; font-size: 20px; font-weight: bold;
+  display: flex; align-items: center; justify-content: center; flex: 0 0 auto;
+}
+.verify .txt { font-size: 14px; color: #2c6b30; line-height: 1.6; }
+.verify .txt b { color: #1d5c20; }
+
+.verify-note {
+  margin-top: 12px; font-size: 12px; color: #999; line-height: 1.7;
+}
+
+/* ---------- 首页 ---------- */
+.hero {
+  background: #fff; border: 1px solid #e0d5c0;
+  padding: 34px 40px; margin-bottom: 22px;
+}
+.hero h1 { color: #b21c1c; font-size: 26px; margin-bottom: 10px; }
+.hero p { color: #666; font-size: 14px; line-height: 1.8; }
+.verify-search {
+  display: flex; gap: 10px; margin-top: 18px;
+}
+.verify-search input {
+  flex: 1; padding: 12px 16px; border: 2px solid #ccc; border-radius: 4px;
+  font-size: 15px;
+}
+.verify-search button {
+  padding: 12px 26px; background: #b21c1c; color: #fff;
+  border: none; border-radius: 4px; font-size: 15px; cursor: pointer;
+}
+.cert-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px;
+}
+.cert-item {
+  background: #fff; border: 1px solid #e4d9c8; border-radius: 6px;
+  padding: 18px 20px; text-decoration: none; color: inherit;
+  transition: box-shadow .15s;
+}
+.cert-item:hover { box-shadow: 0 4px 16px rgba(0,0,0,.1); }
+.cert-item .cn { font-size: 12px; color: #a00; font-weight: 700; margin-bottom: 6px; }
+.cert-item .t { font-size: 15px; color: #222; font-weight: 700; line-height: 1.5; }
+.cert-item .m { font-size: 12px; color: #999; margin-top: 8px; }
+
+/* ---------- 页脚 ---------- */
+.footer {
+  background: #7a0d0d;
+  color: #e9c8c8; font-size: 12px; text-align: center;
+  padding: 18px 20px; line-height: 2;
+}
+.footer a { color: #f3d9a8; text-decoration: none; }
+
+@media (max-width: 720px) {
+  .topnav { display: none; }
+  .cert-card { padding: 24px 20px 22px; }
+  .field { flex-direction: column; }
+  .field .label { text-align: left; text-align-last: left; }
+  .field .value { padding-left: 0; }
+  .cert-grid { grid-template-columns: 1fr; }
+}

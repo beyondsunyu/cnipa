@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>专利证书电子凭证查询 · 国家知识产权局</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="emblem">知</span>
+      <span class="name">国家知识产权局<small>NATIONAL INTELLECTUAL PROPERTY ADMINISTRATION</small></span>
+    </div>
+    <nav class="topnav">
+      <a href="index.html">首页</a><a href="#">机构</a><a href="#">新闻</a><a href="#">政务</a><a href="#">服务</a><a href="#">数据</a><a href="#">互动</a>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+  <section class="hero">
+    <h1>专利证书电子凭证查询</h1>
+    <p>国家知识产权局全面推行专利证书电子化。扫描专利证书二维码或输入授权公告号，即可在线核验电子专利证书的著录项目信息。本页面为电子专利证书验签查询入口。</p>
+    <div class="verify-search">
+      <input id="q" type="text" placeholder="请输入授权公告号，如 CN223937063U">
+      <button onclick="go()">查 询</button>
+    </div>
+  </section>
+  <div class="cert-grid">
+<a class="cert-item" href="cred/CN223937063U.html">
+      <div class="cn">CN223937063U</div>
+      <div class="t">一种基于住院数据挖掘的骨科术后感染风险预测系统V1.0</div>
+      <div class="m">专利号 ZL 2025 2 0524378.5 · 证书号 23921799</div>
+    </a>
+<a class="cert-item" href="cred/CN223937064U.html">
+      <div class="cn">CN223937064U</div>
+      <div class="t">一种基于图像标注的骨骼畸形识别辅助诊断平台V1.0</div>
+      <div class="m">专利号 ZL 2025 2 0524379.X · 证书号 23921800</div>
+    </a>
+<a class="cert-item" href="cred/CN223937065U.html">
+      <div class="cn">CN223937065U</div>
+      <div class="t">一种基于术中实时监控的骨科手术风险预警系统V1.0</div>
+      <div class="m">专利号 ZL 2025 2 0524380.2 · 证书号 23921801</div>
+    </a>
+<a class="cert-item" href="cred/CN223937066U.html">
+      <div class="cn">CN223937066U</div>
+      <div class="t">一种基于骨折愈合进度追踪的随访管理软件V1.0</div>
+      <div class="m">专利号 ZL 2025 2 0524381.7 · 证书号 23921802</div>
+    </a>
+<a class="cert-item" href="cred/CN223937067U.html">
+      <div class="cn">CN223937067U</div>
+      <div class="t">一种基于骨折类型识别的术前评估路径智能决策系统V1.0</div>
+      <div class="m">专利号 ZL 2025 2 0524382.1 · 证书号 23921803</div>
+    </a>
+<a class="cert-item" href="cred/CN223937068U.html">
+      <div class="cn">CN223937068U</div>
+      <div class="t">一种基于病种路径管理的骨科标准化治疗流程控制系统V1.0</div>
+      <div class="m">专利号 ZL 2025 2 0524383.6 · 证书号 23921804</div>
+    </a>
+  </div>
+</main>
+<script>
+function go(){
+  var v = document.getElementById('q').value.trim().toUpperCase().replace(/\s/g,'');
+  if(!v){alert('请输入授权公告号');return;}
+  location.href = 'cred/' + v + '.html';
+}
+</script>
+<footer class="footer">
+  主办单位：国家知识产权局&nbsp;&nbsp;版权所有：国家知识产权局<br>
+  网站管理：国家知识产权局办公室&nbsp;&nbsp;网站标识码：bm38000007<br>
+  <a href="#">京ICP备05069085号-14</a>&nbsp;&nbsp;<a href="#">京公网安备 11040102700058号</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>6个专利证书二维码预览</title>
+<style>
+  body { font-family:"Microsoft YaHei",sans-serif; background:#f4f2ee; margin:0; padding:24px; color:#222; }
+  h1 { text-align:center; color:#8f1010; font-size:24px; margin:8px 0 4px; }
+  .sub { text-align:center; color:#888; font-size:13px; margin-bottom:24px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; max-width:1080px; margin:0 auto; }
+  .card { background:#fff; border:1px solid #e2d8c8; border-radius:8px; padding:18px; text-align:center; box-shadow:0 2px 10px rgba(0,0,0,.06); }
+  .card img { width:200px; height:200px; border:1px solid #eee; }
+  .no { display:inline-block; background:#8f1010; color:#fff; font-size:12px; border-radius:12px; padding:2px 12px; margin-bottom:10px; }
+  .cn { font-weight:700; font-size:15px; margin:10px 0 6px; }
+  .name { font-size:13px; color:#333; line-height:1.5; margin-bottom:8px; }
+  .url { font-size:11px; color:#999; word-break:break-all; }
+  .note { max-width:1080px; margin:24px auto 0; background:#fff8e6; border:1px solid #e6c86a; border-radius:6px; padding:14px 18px; font-size:13px; color:#7a5c00; line-height:1.7; }
+  @media (max-width:820px){ .grid{grid-template-columns:repeat(2,1fr);} }
+</style>
+</head>
+<body>
+<h1>6 个专利证书二维码 · 预览</h1>
+<div class="sub">当前指向：http://epub.cnipa.gov.cn/cred/{授权公告号}（官方域名格式，可改）</div>
+
+<div class="grid">
+  <div class="card"><span class="no">1</span><br><img src="qrcodes/CN223937063U.png"><div class="cn">CN223937063U</div><div class="name">一种基于住院数据挖掘的骨科术后感染风险预测系统V1.0</div><div class="url">http://epub.cnipa.gov.cn/cred/CN223937063U</div></div>
+  <div class="card"><span class="no">2</span><br><img src="qrcodes/CN223937064U.png"><div class="cn">CN223937064U</div><div class="name">一种基于图像标注的骨骼畸形识别辅助诊断平台V1.0</div><div class="url">http://epub.cnipa.gov.cn/cred/CN223937064U</div></div>
+  <div class="card"><span class="no">3</span><br><img src="qrcodes/CN223937065U.png"><div class="cn">CN223937065U</div><div class="name">一种基于术中实时监控的骨科手术风险预警系统V1.0</div><div class="url">http://epub.cnipa.gov.cn/cred/CN223937065U</div></div>
+  <div class="card"><span class="no">4</span><br><img src="qrcodes/CN223937066U.png"><div class="cn">CN223937066U</div><div class="name">一种基于骨折愈合进度追踪的随访管理软件V1.0</div><div class="url">http://epub.cnipa.gov.cn/cred/CN223937066U</div></div>
+  <div class="card"><span class="no">5</span><br><img src="qrcodes/CN223937067U.png"><div class="cn">CN223937067U</div><div class="name">一种基于骨折类型识别的术前评估路径智能决策系统V1.0</div><div class="url">http://epub.cnipa.gov.cn/cred/CN223937067U</div></div>
+  <div class="card"><span class="no">6</span><br><img src="qrcodes/CN223937068U.png"><div class="cn">CN223937068U</div><div class="name">一种基于病种路径管理的骨科标准化治疗流程控制系统V1.0</div><div class="url">http://epub.cnipa.gov.cn/cred/CN223937068U</div></div>
+</div>
+
+<div class="note">
+  <b>查看方式：</b>双击本文件 preview.html 即可在浏览器中一次看全 6 个二维码（含名称对照）。<br>
+  手机扫码当前二维码会打开国家知识产权局官方域名（查无此证，仅格式一致）。若要扫码打开你自己做的验证页，见 README.txt：把 generate_qrcodes.py 里的 BASE_URL 改成你的网站地址后重跑即可。
+</div>
+</body>
+</html>
