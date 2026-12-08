@@ -15,7 +15,7 @@ import qrcode
 import os
 
 # ================= 配置 =================
-BASE_URL = "http://epub.cnipa.gov.cn/cred"   # <-- 改成你的网站地址
+BASE_URL = "https://beyondsunyu.github.io/cnipa/cred"   # GitHub Pages 免费托管地址
 # =========================================
 
 GRANTS = [
@@ -36,7 +36,7 @@ os.makedirs(OUT, exist_ok=True)
 
 for i in range(6):
     gn = GRANTS[i].replace(" ", "")   # CN223937063U
-    url = f"{BASE_URL.rstrip('/')}/{gn}"
+    url = f"{BASE_URL.rstrip('/')}/{gn}.html"
     qr = qrcode.QRCode(
         version=None,
         error_correction=qrcode.constants.ERROR_CORRECT_M,
